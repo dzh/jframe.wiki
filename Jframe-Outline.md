@@ -23,13 +23,13 @@
     - PluginUnit 实现Plugin功能
           - PluginServiceClassLoader 实现服务注入功能的Plugin加载器（待改进实现）
           - PluginContext 插件生命周期管理
-                - Plugin 插件生命周期类
-                - @Plugin注解配置行为，如启动、停止次序
+              - Plugin 插件生命周期类
+              - @Plugin注解配置行为，如启动、停止次序
           - Dispatcher消息分发器
-                - Plugin之间的消息通讯, 默认实现DefDispatcher，config定制消息行为，如`context.dispatcher =                 jframe.ext.dispatch.ActivemqDispatcher`
-                - @Message注解Plugin的消息行为，如接收的消息类型、启动发送/接收功能
-                    - 可发消息PluginSender，可读消息PluginRecver
-                    - 其他注解jframe.core.plugin.annotation
+              - Plugin之间的消息通讯, 默认实现DefDispatcher，config定制消息行为，如`context.dispatcher =                 jframe.ext.dispatch.ActivemqDispatcher`
+              - @Message注解Plugin的消息行为，如接收的消息类型、启动发送/接收功能
+                  - 可发消息PluginSender，可读消息PluginRecver
+                  - 其他注解jframe.core.plugin.annotation
 
 ## How To Use Launcher Api
 - pom依赖jframe-launcher
