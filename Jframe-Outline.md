@@ -2,7 +2,7 @@
 项目地址 https://github.com/dzh/jframe  
 演示示例工程 jframe/jframe-demo
 
-## 特性概述
+## Jframe Feature
 - jfv1.x可运行于jdk1.5 or higher
 - Launcher启动器
     - Main 启动launcher
@@ -49,6 +49,6 @@
         - Import-Plugin 需要用到的其他插件
         - Export-Class 将类导出给其他插件可见
 
-## [调式jframe](https://github.com/dzh/jframe/blob/master/doc/jframe_manual_zh_CN.org)
+## [Jframe Debug](https://github.com/dzh/jframe/blob/master/doc/jframe_manual_zh_CN.org)
 - 在eclipse中调式
 - 远程调式
